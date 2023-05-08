@@ -5,7 +5,7 @@ Você pode usar o `pip` para instalar seu pacote e verificar se ele funciona.
 Crie um `ambiente virtual` e instale seu pacote a partir do TestPyPI:
 
 ```bash
-python3 -m pip install --index-url https://test.pypi.org/simple/ --no-deps skga-by-MLRG==0.0.1
+python3 -m pip install --index-url https://test.pypi.org/simple/ --no-deps skga
 ```
 
 Certifique-se de especificar seu nome de usuário no nome do pacote!
@@ -14,9 +14,9 @@ O pip deve instalar o pacote do TestPyPI e a saída deve ser algo parecido com i
 
 ```
 Collecting skga-by-MLRG
-   Downloading https://test-files.pythonhosted.org/packages/.../skga-by-MLRG-0.0.1-py3-none-any.whl
-Installing collected packages: skga-by-MLRG
-    Successfully installed skga-by-MLRG-0.0.1
+   Downloading https://test-files.pythonhosted.org/packages/.../skga-0.0.1-py3-none-any.whl
+Installing collected packages: skga
+    Successfully installed skga-0.0.1
 ```
 
    Este exemplo usa a opção ``--index-url`` para especificar o TestPyPI em vez de
@@ -34,5 +34,5 @@ Certifique-se de ainda estar em seu ambiente virtual e execute o Python:
 e importe o pacote:
 
 ```python
->>> from skga-by-MLRG import HyperBRKGASearchCV
+>>> from skga import HyperBRKGASearchCV
 ```
